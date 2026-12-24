@@ -1,0 +1,86 @@
+<!-- filepath: /index.html -->
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:," />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#02040D" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="description" content="送给你的小礼物 · 圣诞快乐" />
+    <title>送给你的小礼物</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        min-width: 100%;
+        max-width: none;
+        height: 100%;
+        height: 100dvh;
+        overflow: hidden;
+        background: #02040d;
+      }
+      #app {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        background: #02040d;
+      }
+      #canvas-fallback[hidden] {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="stage" aria-label="冬夜雪山湖畔与樱花烟花场景"></canvas>
+
+      <div id="greeting" aria-live="polite">
+        <p class="greeting-main">圣诞快乐</p>
+        <p class="greeting-sub">满怀心意送给你的小礼物</p>
+      </div>
+
+      <nav id="scene-nav" aria-label="Scene Selector">
+        <button
+          type="button"
+          class="scene-dot is-active"
+          data-scene="0"
+          aria-label="Scene 1"
+          aria-current="step"
+        ></button>
+        <button
+          type="button"
+          class="scene-dot"
+          data-scene="1"
+          aria-label="Scene 2"
+        ></button>
+        <button
+          type="button"
+          class="scene-dot"
+          data-scene="2"
+          aria-label="Scene 3"
+        ></button>
+        <button
+          type="button"
+          class="scene-dot"
+          data-scene="3"
+          aria-label="Scene 4"
+        ></button>
+      </nav>
+    </div>
+
+    <div id="canvas-fallback" hidden role="status" aria-live="polite">
+      <div class="fallback-glow" aria-hidden="true"></div>
+      <p class="greeting-main">圣诞快乐</p>
+      <p class="greeting-sub">满怀心意送给你的小礼物</p>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+# filepath: /.gitignore
+node_modules/
+.DS_Store
+*.log
+.env*
+dist/
